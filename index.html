@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pass Generator</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <script src="./js/index.js" defer></script>
+</head>
+<body>
+    
+<div id="root">
+<div id="app">
+<header>
+    <button id="logo"><img src="./img/logo.jpg" alt=""></button>
+    <div id="pass-status"><img src="./assets/shield.svg" alt=""> <span id="pass-status-info">Strong</span> </div>
+</header>
+<main>
+
+<header>
+    <span>New password</span> <button id="refresh"> <img src="./assets/refresh-ccw.svg" alt=""></button>
+</header>
+
+
+    <div class="chars-length">
+        <div id="chars">16</div>
+        
+        <div class="chars_controls">
+            <button id="reduce">  <img src="./assets/chevron-left.svg" alt=""> &LeftArrow;</button>
+            <div>Characters</div>
+            <button id="increase"> <img src="./assets/chevron-right.svg" alt="">  &RightArrow;</button>
+        </div>
+    </div>
+<div class="chars-settings">
+    <div class="chars-settings-item">
+        <label for="digits">Digits<input id="digits" type="checkbox"></label>
+    </div>
+
+ <div class="chars-settings-item">
+        <label for="capital">Capital<input id="capital" type="checkbox"></label>
+    </div>
+
+     <div class="chars-settings-item">
+        <label for="symbols">Symbols<input id="symbols" type="checkbox"></label>
+    </div>
+    
+</div>
+
+<div class="chars-result">
+    <div id="password">* * * * * * </div>
+    <button id="copy">Copy</button>
+</div>
+
+
+</main>
+<footer></footer>
+  </div>
+</div>
+
+
+
+</body>
+</html>

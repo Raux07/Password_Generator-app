@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Bangers", system-ui;
+}
+
+
+
+#app{
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+header{
+    max-width: 375px;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+
+main{
+    max-width: 375px;
+    height: 100px;
+    margin: 0 auto;
+
+}
+
+.chars_controls{
+    display: flex;
+    justify-content: space-between;
+    button{
+        background: none;
+        border: none;
+        cursor: pointer;
+        outline: none;
+        transition: all .2s ease;
+        &:hover{
+            transform: scale(1.1);
+        }
+    }
+}
+
+#chars{
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.chars-settings-item{
+    width: 100%;
+    height: 100px;
+
+    label{
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+#pass-status{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(0, 255, 255, 0.151);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+#password{
+   font-size: 2rem;
+}
+
+#refresh{
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 15px;
+    background: #82f095;
+    transition: all .2s ease;
+    cursor: pointer;
+    &:hover{
+        transform: rotate(360deg);
+    }
+
+}
+
+#logo{
+    background: none;
+    outline: none;
+    border: none;
+    img{
+        width: 50px;
+        border-radius: 50%;
+    }
+}
+
+.chars-result{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+#copy{
+    border: none;
+    outline: none;
+    background: #82f095;
+    color: black;
+    width: 90px;
+    height: 40px;
+    border-radius: 15px;
+     font-family: "Bangers", system-ui;
+     font-size: 1.5rem;
+
+        cursor: pointer;
+      transition: all 0.3s ease;
+      &:hover{
+        transform: scale(1.1);
+      }
+}
+
